@@ -4,7 +4,7 @@ Section: Tweaks
 Maintainer: iTweakerDev
 Depends: firmware (>5.0), mobilesubstrate
 Architecture: iphoneos-arm
-Filename: ./debs/ai.akemi.appsyncunified_116.0_iphoneos-arm
+Filename: ./debs/ai.akemi.appsyncunified_116.0_iphoneos-arm.deb
 Size: 51 658
 MD5sum: 536009a11dad57e48a5563224eaffaff
 Description: Allows installing unsigned apps.
@@ -17,7 +17,7 @@ Section: Tweaks
 Maintainer: iTweakerDev
 Depends: preferenceloader
 Architecture: iphoneos-arm64
-Filename: ./debs/ai.akemi.appsyncunified_116.0_iphoneos-arm64
+Filename: ./debs/ai.akemi.appsyncunified_116.0_iphoneos-arm64.deb
 Size: 49 472
 MD5sum: d6a31911e878b83e47c6525fa29ecef1
 Description: Allows installing unsigned apps.
