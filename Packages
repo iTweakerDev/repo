@@ -6,11 +6,10 @@ Depends: firmware (>5.0), mobilesubstrate
 Architecture: iphoneos-arm
 Filename: ./debs/ai.akemi.appsyncunified_116.0_iphoneos-arm
 Size: 51 658
-MD5sum: 53 60 09 a1 1d ad 57 e4 8a 55 63 22 4e af fa ff
+MD5sum: 536009a11dad57e48a5563224eaffaff
 Description: Allows installing unsigned apps.
 Name: AppSync Unified
 Author: Linus Yang
-Depiction: https://itweakerdev.github.io/itweakerdev.github.io/depictions/?p=ai.akemi.appsyncunified
 
 Package: ai.akemi.appsyncunified
 Version: 116.0
@@ -20,9 +19,8 @@ Depends: preferenceloader
 Architecture: iphoneos-arm64
 Filename: ./debs/ai.akemi.appsyncunified_116.0_iphoneos-arm64
 Size: 49 472
-MD5sum: d6 a3 19 11 e8 78 b8 3e 47 c6 52 5f a2 9e ce f1
+MD5sum: d6a31911e878b83e47c6525fa29ecef1
 Description: Allows installing unsigned apps.
 Name: AppSync Unified
 Author: Linus Yang
-Depiction: https://itweakerdev.github.io/itweakerdev.github.io/depictions/?p=ai.akemi.appsyncunified
 
