@@ -10,7 +10,6 @@ MD5sum: 536009a11dad57e48a5563224eaffaff
 Description: Allows installing unsigned apps.
 Name: AppSync Unified
 Author: Linus Yang
-Depiction: https://itweakerdev.github.io/itweakerdev.github.io/depictions/?p=ai.akemi.appsyncunified
 
 Package: ai.akemi.appsyncunified
 Version: 116.0
@@ -24,5 +23,29 @@ MD5sum: d6a31911e878b83e47c6525fa29ecef1
 Description: Allows installing unsigned apps.
 Name: AppSync Unified
 Author: Linus Yang
-Depiction: https://itweakerdev.github.io/itweakerdev.github.io/depictions/?p=ai.akemi.appsyncunified
 
+Package: Preferenceloader
+Version: 2.3.3
+Section: Tweaks
+Maintainer: iTweakerDev
+Depends: 
+Architecture: iphoneos-arm64
+Filename: ./debs/preferenceloader_2.3.3_iphoneos-arm64.deb
+Size: 37 576
+MD5sum: d6a31911e878b83e47c6525fa29ecef1
+Description: 307b81e1058abe76d56ce28128f2deeb
+Name: Preference Loader
+Author: Dustin Howett
+
+Package: Preferenceloader
+Version: 2.3.3
+Section: Tweaks
+Maintainer: iTweakerDev
+Depends: 
+Architecture: iphoneos-arm64e
+Filename: ./debs/preferenceloader_2.3.3_iphoneos-arm64e.deb
+Size: 36 000
+MD5sum: 39cef79f93dd8cb88e4fe55d73331407
+Description: 
+Name: Preference Loader
+Author: Dustin Howett
