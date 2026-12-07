@@ -32,8 +32,8 @@ Depends:
 Architecture: iphoneos-arm64
 Filename: ./debs/preferenceloader_2.3.3_iphoneos-arm64.deb
 Size: 37 576
-MD5sum: d6a31911e878b83e47c6525fa29ecef1
-Description: 307b81e1058abe76d56ce28128f2deeb
+MD5sum: 307b81e1058abe76d56ce28128f2deeb
+Description: 
 Name: Preference Loader
 Author: Dustin Howett
 
