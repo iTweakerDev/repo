@@ -1,51 +1,126 @@
 Package: ai.akemi.appsyncunified
 Version: 116.0
-Section: Tweaks
-Maintainer: iTweakerDev
-Depends: firmware (>5.0), mobilesubstrate
 Architecture: iphoneos-arm
-Filename: ./debs/ai.akemi.appsyncunified_116.0_iphoneos-arm
-Size: 51 658
+Maintainer: iTweakerDev
+Installed-Size: 636
+Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (< 1.1)
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
+Provides: appsync, net.angelxwind.appsyncunified
+Filename: debs/ai.akemi.appsyncunified_116.0_iphoneos-arm.deb
+Size: 51658
 MD5sum: 536009a11dad57e48a5563224eaffaff
-Description: Allows installing unsigned apps.
+SHA1: e0fa412cb3c26718887edd834804c88909297079
+SHA256: 0036f28fcbdb165d4f58968a237ca9fe7b6ed33fea25b9a5eb1fc141f6bf5a09
+Section: Tweaks
+Homepage: 
+Description: Enables the ability to install unsigned/fakesigned iOS applications.
+Author: Karen/あけみ, Linus Yang
+Depiction: 
 Name: AppSync Unified
-Author: Linus Yang
 
 Package: ai.akemi.appsyncunified
 Version: 116.0
-Section: Tweaks
-Maintainer: iTweakerDev
-Depends: preferenceloader
 Architecture: iphoneos-arm64
-Filename: ./debs/ai.akemi.appsyncunified_116.0_iphoneos-arm64
-Size: 49 472
+Maintainer: iTweakerDev
+Installed-Size: 668
+Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (< 1.1)
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
+Provides: appsync, net.angelxwind.appsyncunified
+Filename: debs/ai.akemi.appsyncunified_116.0_iphoneos-arm64.deb
+Size: 49472
 MD5sum: d6a31911e878b83e47c6525fa29ecef1
-Description: Allows installing unsigned apps.
+SHA1: d00d2667c0d5421dddfc70a2734f1d63b972a535
+SHA256: 2bdaac72a6d1b006309b7dd28f51b1e3d351d3d8758fc9f08ca670f1d71eb382
+Section: Tweaks
+Homepage: 
+Description: Enables the ability to install unsigned/fakesigned iOS applications.
+Author: Karen/あけみ, Linus Yang
+Depiction: 
 Name: AppSync Unified
-Author: Linus Yang
 
-Package: Preferenceloader
-Version: 2.3.3
-Section: Tweaks
+Package: com.itweakerdev.lockseconds
+Version: 0.3
+Architecture: iphoneos-arm
 Maintainer: iTweakerDev
-Depends: 
+Installed-Size: 220
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.itweakerdev.lockseconds_0.3_iphoneos-arm.deb
+Size: 15520
+MD5sum: 5432caae0da2be3fccdcb2e99668e486
+SHA1: 1b78a16d11350135a06b3f1269600847024a099f
+SHA256: 3fe93bad957828a621b12380d2f06198b6cf50a8133b059a7e3eed45622d5ff6
+Section: Tweaks
+Description: Adds seconds to the Lock Screen clock (iOS 15 - 18).
+Author: iTweakerDev
+Name: LockSeconds (iOS 15 - 18)
+
+Package: com.itweakerdev.lockseconds
+Version: 0.3
 Architecture: iphoneos-arm64
-Filename: ./debs/preferenceloader_2.3.3_iphoneos-arm64.deb
-Size: 37 576
-MD5sum: 307b81e1058abe76d56ce28128f2deeb
-Description: 
-Name: Preference Loader
-Author: Dustin Howett
-
-Package: Preferenceloader
-Version: 2.3.3
-Section: Tweaks
 Maintainer: iTweakerDev
-Depends: 
+Installed-Size: 220
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.itweakerdev.lockseconds_0.3_iphoneos-arm64.deb
+Size: 15572
+MD5sum: bf3e1fb2dc1d03e41e6d9fa39dd8ca98
+SHA1: 8efd766962aa5ab8773576ded34fc0103f8896cb
+SHA256: 8131de64fc0bbdfaa0a7ab978127b9e2b2e4501cf4e07f03ff92a916bce2d809
+Section: Tweaks
+Description: Adds seconds to the Lock Screen clock (iOS 15 - 18).
+Author: iTweakerDev
+Name: LockSeconds (iOS 15 - 18)
+
+Package: com.itweakerdev.lockseconds
+Version: 0.3
 Architecture: iphoneos-arm64e
-Filename: ./debs/preferenceloader_2.3.3_iphoneos-arm64e.deb
-Size: 36 000
+Maintainer: iTweakerDev
+Installed-Size: 220
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.itweakerdev.lockseconds_0.3_iphoneos-arm64e.deb
+Size: 15518
+MD5sum: 5f326ba316f9a3b8c28dd27dbd1efc07
+SHA1: cd7cc7141978911b191a781072368e70e9110e4e
+SHA256: c9e341b74a54949ab565d01e366f7af65439a5d7a01fae3b93fbedbe741d73fd
+Section: Tweaks
+Description: Adds seconds to the Lock Screen clock (iOS 15 - 18).
+Author: iTweakerDev
+Name: LockSeconds (iOS 15 - 18)
+
+Package: preferenceloader
+Version: 2.3.3
+Architecture: iphoneos-arm64
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Installed-Size: 416
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: preferenceloader-legacy
+Replaces: preferenceloader-legacy
+Filename: debs/preferenceloader_2.3.3_iphoneos-arm64.deb
+Size: 37576
+MD5sum: 307b81e1058abe76d56ce28128f2deeb
+SHA1: 986b9c332b343aff544ad181f869f9bde33f211f
+SHA256: eaacb5204e13dee166cc44763566bbbd565fbf3cf1ecc25b1a2f432b6bee6f86
+Section: System
+Description: A MobileSubstrate-based utility that allows developers to add entries to the Settings application
+Author: Dustin Howett <dustin@howett.net>
+Name: PreferenceLoader
+
+Package: preferenceloader
+Version: 2.3.3
+Architecture: iphoneos-arm64e
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Installed-Size: 416
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: preferenceloader-legacy
+Replaces: preferenceloader-legacy
+Filename: debs/preferenceloader_2.3.3_iphoneos-arm64e.deb
+Size: 36000
 MD5sum: 39cef79f93dd8cb88e4fe55d73331407
-Description: 
-Name: Preference Loader
-Author: Dustin Howett
+SHA1: dc495e93d9f247bd695b356bfdd7c7b1f2658619
+SHA256: 637aa2d7bbb52e5f0fa823647f71f6f27b5c32ef9e6125dcda2b575b0364430b
+Section: System
+Description: A MobileSubstrate-based utility that allows developers to add entries to the Settings application
+Author: Dustin Howett <dustin@howett.net>
+Name: PreferenceLoader
+
