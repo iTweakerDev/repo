@@ -1,7 +1,7 @@
 Package: ai.akemi.appsyncunified
 Version: 116.0
 Architecture: iphoneos-arm
-Maintainer: iTweakerDev
+Maintainer: Karen/あけみ <karen@akemi.ai>
 Installed-Size: 636
 Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
 Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (< 1.1)
@@ -13,10 +13,10 @@ MD5sum: 536009a11dad57e48a5563224eaffaff
 SHA1: e0fa412cb3c26718887edd834804c88909297079
 SHA256: 0036f28fcbdb165d4f58968a237ca9fe7b6ed33fea25b9a5eb1fc141f6bf5a09
 Section: Tweaks
-Homepage: 
+Homepage: https://cydia.akemi.ai/
 Description: Enables the ability to install unsigned/fakesigned iOS applications.
-Author: Karen/あけみ, Linus Yang
-Depiction: 
+Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
+Depiction: https://cydia.akemi.ai/?page/ai.akemi.appsyncunified
 Name: AppSync Unified
 
 Package: ai.akemi.appsyncunified
@@ -27,7 +27,7 @@ Installed-Size: 668
 Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
 Conflicts: 
 Replaces: 
-Provides: appsync, net.angelxwind.appsyncunified
+Provides: 
 Filename: debs/ai.akemi.appsyncunified_116.0_iphoneos-arm64.deb
 Size: 49472
 MD5sum: d6a31911e878b83e47c6525fa29ecef1
@@ -39,6 +39,73 @@ Description: Enables the ability to install unsigned/fakesigned iOS applications
 Author: Karen/あけみ, Linus Yang
 Depiction: 
 Name: AppSync Unified
+
+Package: com.barabadev.snowboardios17fix
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: BarabaDev
+Depends: com.spark.snowboard (= 1.5.37-Beta4-rootless)
+Conflicts: com.barabadev.snowboardsettingsiconsfix
+Replaces: com.barabadev.snowboardsettingsiconsfix
+Filename: debs/com.barabadev.snowboardios17fix_1.0_iphoneos-arm64.deb
+Size: 5464
+MD5sum: 678edab9093ddf119c5e278b1cd60eae
+SHA1: e3c089dfd6bb72779be1731c7e03bba5bf4e9994
+SHA256: b619d5ab4af4ff2d34521a65437def1770f7706735be430acfcf6b79d9dba86a
+Section: Tweaks
+Description: Fixes SnowBoard on iOS 17.
+Author: BarabaDev
+Name: SnowBoard iOS 17 Fix
+
+Package: com.bvn.dynamicstagefix17
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: BVN Repo
+Installed-Size: 336
+Depends: mobilesubstrate, firmware (>= 17.0)
+Filename: debs/com.bvn.dynamicstagefix17_1.0.0_iphoneos-arm64.deb
+Size: 7904
+MD5sum: f2912264b4a0b666127563ea85104c89
+SHA1: 1a929d456d932e8e1d1238167f5c148421a95b50
+SHA256: 5eea1ac0356e34b5ab60e08c378319a6ff04ef09dfdf02394b226187d222f8d8
+Section: Tweaks
+Description: Sửa lỗi Dynamic Stage không hoạt động trên ios 17
+Author: BVN Repo
+Icon: https://bvnrepo.xyz/icon/tinhchinh.png
+Name: Dynamic Stage Fix17
+Sileodepiction: https://bvnrepo999.github.io/sileodepictions/Fix17.json
+
+Package: com.itweakerdev.infinitezoom
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: iTweakerDev
+Installed-Size: 184
+Depends: mobilesubstrate
+Filename: debs/com.itweakerdev.infinitezoom_1.0.0_iphoneos-arm64.deb
+Size: 5076
+MD5sum: f320bc9d8170d355459082f695ec7226
+SHA1: 126dad0294ef6c1d922a37e1fa9b3b3b615b60f8
+SHA256: f89cb4055257d2b1efb5086bf6c281bc1b5f48fe518365672496a81550437f9a
+Section: Tweaks
+Description: Unlimited photo enlargement in Photos.
+Author: iTweakerDev
+Name: InfiniteZoom
+
+Package: com.itweakerdev.infinitezoom
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: iTweakerDev
+Installed-Size: 184
+Depends: mobilesubstrate
+Filename: debs/com.itweakerdev.infinitezoom_1.0.0_iphoneos-arm64e.deb
+Size: 5002
+MD5sum: 59250d568830a2bd70350c72f9d42bd2
+SHA1: 693ac920e4889206b24b021931eeeb79dfaffd3e
+SHA256: e1ed0a54f9dd3fd4a0a58f6d10a6e68186491321449be2075876480a620b66d0
+Section: Tweaks
+Description: Unlimited photo enlargement in Photos.
+Author: iTweakerDev
+Name: InfiniteZoom
 
 Package: com.itweakerdev.lockseconds
 Version: 0.3
@@ -87,6 +154,139 @@ Section: Tweaks
 Description: Adds seconds to the Lock Screen clock (iOS 15 - 18).
 Author: iTweakerDev
 Name: LockSeconds (iOS 15 - 18)
+
+Package: com.itweakerdev.skipphotosdeleteconfirm
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: iTweakerDev
+Installed-Size: 184
+Depends: mobilesubstrate
+Filename: debs/com.itweakerdev.skipphotosdeleteconfirm_1.0.0_iphoneos-arm64.deb
+Size: 5094
+MD5sum: 10247c34b3d0f74f5f4a19eb1d6e91fc
+SHA1: 3ee5db2073c6bd0f13728fcfd89ed49f120989cc
+SHA256: 81eb77b142cf2753ac7a42ab79a75a24b4a27612df73290c9b2c167999b3b5f3
+Section: Tweaks
+Description: Skip the delete confirmation in Photos.
+Author: iTweakerDev
+Name: SkipPhotosDelConfirm
+
+Package: com.itweakerdev.skipphotosdeleteconfirm
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: iTweakerDev
+Installed-Size: 184
+Depends: mobilesubstrate
+Filename: debs/com.itweakerdev.skipphotosdeleteconfirm_1.0.0_iphoneos-arm64e.deb
+Size: 5110
+MD5sum: 82b557ce15d2cd9ac8197033399a7292
+SHA1: 71a6cad48d7faa10a2142d2ab14297f59e4f6ea9
+SHA256: b9fcf5e10e2671790be89ee8b264694c3f3c3e6cdfc9514d6c213976944a7394
+Section: Tweaks
+Description: Skip the delete confirmation in Photos.
+Author: iTweakerDev
+Name: SkipPhotosDelConfirm
+
+Package: com.itweakerdev.statusseconds
+Version: 0.1
+Architecture: iphoneos-arm
+Maintainer: iTweakerDev
+Installed-Size: 188
+Depends: mobilesubstrate
+Filename: debs/com.itweakerdev.statusseconds_0.1_iphoneos-arm.deb
+Size: 12786
+MD5sum: 0d5a8f34f23d7cf3e40340a91fc114e7
+SHA1: aec1cb72b3b3db507848d492f1c623af6fe58dd2
+SHA256: 308a51c774a31fdb31e92324a96abccf7f479a2c88d656b4244f297cf47f1fd8
+Section: Tweaks
+Description: Adds seconds to the status bar clock (iOS 14 - 18)
+Author: iTweakerDev
+Name: StatusSeconds
+
+Package: com.itweakerdev.statusseconds
+Version: 0.1
+Architecture: iphoneos-arm64
+Maintainer: iTweakerDev
+Installed-Size: 188
+Depends: mobilesubstrate
+Filename: debs/com.itweakerdev.statusseconds_0.1_iphoneos-arm64.deb
+Size: 12830
+MD5sum: eb270b9ccd66efdbfe205f94845064d6
+SHA1: ec05c12963d33b6da53e51f2968e9e8be1385915
+SHA256: 86579997878e1e5bea7384183d58d4816ff394200221d0559de12f6606baa41d
+Section: Tweaks
+Description: Adds seconds to the status bar clock (iOS 14 - 18)
+Author: iTweakerDev
+Name: StatusSeconds
+
+Package: com.itweakerdev.statusseconds
+Version: 0.1
+Architecture: iphoneos-arm64e
+Maintainer: iTweakerDev
+Installed-Size: 188
+Depends: mobilesubstrate
+Filename: debs/com.itweakerdev.statusseconds_0.1_iphoneos-arm64e.deb
+Size: 12804
+MD5sum: f499c8706f4dc5348ff9391cb22a5512
+SHA1: 5c6522381ea77b259f2a294bb39896b0669667a5
+SHA256: 4cc650d4c20fc2c7c15d829a8df58c4e45d71c0b31d8bc086ec7861b67e11a79
+Section: Tweaks
+Description: Adds seconds to the status bar clock (iOS 14 - 18)
+Author: iTweakerDev
+Name: StatusSeconds
+
+Package: com.itweakerdev.ytlighterdark
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: iTweakerDev
+Installed-Size: 88
+Depends: mobilesubstrate
+Filename: debs/com.itweakerdev.ytlighterdark_1.0.0_iphoneos-arm64.deb
+Size: 5022
+MD5sum: 69fd49b6ac4043ff0cce39624e0b5dab
+SHA1: 80bbb44838a3869cf315f571a91b72e2a3505145
+SHA256: a854b82908f49ffce43eb90c90ea2bbffbd186d699475cc8a6c0fd44a1880fa8
+Section: Tweaks
+Description: Reverts the pre-2023 YT dark background color.
+Author: iTweakerDev
+Name: YTLighterDark
+
+Package: com.shalamand3r.livesafarireborn
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Skitty/shalamand3r
+Installed-Size: 232
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.shalamand3r.livesafarireborn_1.0_iphoneos-arm64.deb
+Size: 55470
+MD5sum: 80b017a38c908cfe16809780c824fafd
+SHA1: d0fef3f0cce71696077f5f73c18bcf37f492ad80
+SHA256: d92eb1405b5c18a3eb465291be93260241e6ff28d531b3c7c506049bf378bc79
+Section: Tweaks
+Description: Make Safari's icon point north
+Author: Skitty/shalamand3r
+Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/livesafarireborn.png?raw=true
+Name: LiveSafariReborn
+Sileodepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/livesafarireborn.json
+
+Package: com.spark.snowboard
+Version: 1.5.37-Beta4-rootless
+Architecture: iphoneos-arm64
+Maintainer: Spark
+Installed-Size: 3268
+Depends: mobilesubstrate, preferenceloader
+Conflicts: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Replaces: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Provides: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Filename: debs/com.spark.snowboard_1.5.37-Beta4-rootless_iphoneos-arm64.deb
+Size: 1128570
+MD5sum: a7239a85eee273dc2f297878702a97b8
+SHA1: 1b3e80eb10ea03f6ed54f23262789ef37aa02656
+SHA256: 21c4686ced56eede121bc91efcaae27dc2c553857b565351361cd1ae772929d0
+Section: Tweaks
+Description: Snowboard theming engine
+Author: Spark & Dennis D. Bednarz
+Name: SnowBoard
 
 Package: preferenceloader
 Version: 2.3.3
