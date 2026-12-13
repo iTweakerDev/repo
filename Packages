@@ -22,22 +22,22 @@ Name: AppSync Unified
 Package: ai.akemi.appsyncunified
 Version: 116.0
 Architecture: iphoneos-arm64
-Maintainer: iTweakerDev
+Maintainer: Karen/あけみ <karen@akemi.ai>
 Installed-Size: 668
 Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
-Conflicts: 
-Replaces: 
-Provides: 
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (< 1.1)
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
+Provides: appsync, net.angelxwind.appsyncunified
 Filename: debs/ai.akemi.appsyncunified_116.0_iphoneos-arm64.deb
 Size: 49472
 MD5sum: d6a31911e878b83e47c6525fa29ecef1
 SHA1: d00d2667c0d5421dddfc70a2734f1d63b972a535
 SHA256: 2bdaac72a6d1b006309b7dd28f51b1e3d351d3d8758fc9f08ca670f1d71eb382
 Section: Tweaks
-Homepage: 
+Homepage: https://cydia.akemi.ai/
 Description: Enables the ability to install unsigned/fakesigned iOS applications.
-Author: Karen/あけみ, Linus Yang
-Depiction: 
+Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
+Depiction: https://cydia.akemi.ai/?page/ai.akemi.appsyncunified
 Name: AppSync Unified
 
 Package: com.barabadev.snowboardios17fix
@@ -60,19 +60,18 @@ Name: SnowBoard iOS 17 Fix
 Package: com.bvn.dynamicstagefix17
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Maintainer: BVN Repo
+Maintainer: iTweakerDev
 Installed-Size: 336
 Depends: mobilesubstrate, firmware (>= 17.0)
-Filename: debs/com.bvn.dynamicstagefix17_1.0.0_iphoneos-arm64.deb
-Size: 7904
-MD5sum: f2912264b4a0b666127563ea85104c89
-SHA1: 1a929d456d932e8e1d1238167f5c148421a95b50
-SHA256: 5eea1ac0356e34b5ab60e08c378319a6ff04ef09dfdf02394b226187d222f8d8
+Filename: debs/com.bvn.dynamicstagefix17_1.0.0_iphoneos-arm64(1).deb
+Size: 7884
+MD5sum: 8720c82d6fc0a2801066c46e067382b6
+SHA1: 1161b113ff113f96133ee327be208c8639fe043a
+SHA256: 15bfd38a7f585d200237cb817e6418cefec4e9e7f0bf06eb05e3a94a191d7752
 Section: Tweaks
-Description: Sửa lỗi Dynamic Stage không hoạt động trên ios 17
-Author: BVN Repo
-Icon: https://bvnrepo.xyz/icon/tinhchinh.png
-Name: Dynamic Stage Fix17
+Description: Fixes DynamicStage on iOS 17
+Author: BVN
+Name: DynamicStageFix17
 Sileodepiction: https://bvnrepo999.github.io/sileodepictions/Fix17.json
 
 Package: com.itweakerdev.infinitezoom
@@ -251,6 +250,38 @@ Description: Reverts the pre-2023 YT dark background color.
 Author: iTweakerDev
 Name: YTLighterDark
 
+Package: com.itweakerdev.ytredsubscribebutton
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: you
+Installed-Size: 92
+Depends: mobilesubstrate
+Filename: debs/com.itweakerdev.ytredsubscribebutton_1.0.0_iphoneos-arm.deb
+Size: 7510
+MD5sum: 4ed301ebbd9e6eb19c4c5b9f0bd409f6
+SHA1: 343badf9c9771f05092480ccec7a9ddf4b7a1a56
+SHA256: 98f710fd56d9913d022f273c1bdb25585156eea13509f79a6781167821ecb0e0
+Section: Tweaks
+Description: Changes the YT subscribe button back to red.
+Author: you
+Name: YTRedSubscribeButton
+
+Package: com.itweakerdev.ytredsubscribebutton
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: you
+Installed-Size: 92
+Depends: mobilesubstrate
+Filename: debs/com.itweakerdev.ytredsubscribebutton_1.0.0_iphoneos-arm64.deb
+Size: 7592
+MD5sum: b278f354dfc6d557f2bacc8637e1c484
+SHA1: 61e676cf19577f52cbf9b0ee20bb82b39254afc8
+SHA256: 0174fb40f36592cbb1873d4a8b28fdd0ea8444ff42be9a613aea07d47927293a
+Section: Tweaks
+Description: Changes the YT subscribe button back to red.
+Author: you
+Name: YTRedSubscribeButton
+
 Package: com.shalamand3r.livesafarireborn
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -268,6 +299,22 @@ Author: Skitty/shalamand3r
 Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/livesafarireborn.png?raw=true
 Name: LiveSafariReborn
 Sileodepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/livesafarireborn.json
+
+Package: com.spark.sneakycam
+Version: 2.2.2
+Architecture: iphoneos-arm64
+Maintainer: iTweakerDev
+Depends: mobilesubstrate, preferenceloader, cy+cpu.arm64v8 | oldabi-xina | oldabi
+Filename: debs/com.spark.sneakycam_2.2.2_iphoneos-arm64(2).deb
+Size: 106536
+MD5sum: 427069de1b6d304ad7bb2c5a393571e9
+SHA1: c12149b8fc2ee85dc2d035e712c45ed38cc7c5ed
+SHA256: 555edea7731c5f7c8bb9bed8a151f43ebd196347206761cbd81f2b34eb2a4e97
+Section: Tweaks
+Description: Discretely take a photo or record a video from anywhere, even with your screen off.
+Author: Spark
+Icon: https://repo.cypwn.xyz/assets/repo/Featured/sneakycam.png
+Name: SneakyCam
 
 Package: com.spark.snowboard
 Version: 1.5.37-Beta4-rootless
